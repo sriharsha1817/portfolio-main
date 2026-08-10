@@ -1760,6 +1760,31 @@ pre code { background: none; padding: 0; }
   justify-content: flex-end;
 }
 
+/* Clickable LeetCode Stat Card */
+.stat-card--link {
+  text-decoration: none !important;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 1.5px solid transparent;
+}
+.stat-card--link:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 12px 30px rgba(255, 161, 22, 0.25);
+  border-color: #FFA116;
+  background: rgba(255, 161, 22, 0.04);
+}
+.stat-card--link:hover .stat-number {
+  color: #FFA116;
+}
+.stat-card--link:hover .stat-sublabel {
+  color: #FFA116;
+  font-weight: 600;
+}
+
 
 
 
