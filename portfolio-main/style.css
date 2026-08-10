@@ -1865,6 +1865,11 @@ pre code { background: none; padding: 0; }
   transform: translate(2px, -2px);
 }
 
+/* Hide top-right Volunteer and Conference badges */
+.community-card__badge {
+  display: none !important;
+}
+
 
 
 
