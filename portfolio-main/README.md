@@ -6,7 +6,7 @@ Welcome to the official repository for my personal developer portfolio website. 
 
 ## 🌟 Live Demo
 
-- **Local Preview**: `http://localhost:8000/`
+- **Local Preview**: https://sri-harsha.vercel.app
 - **GitHub Profile**: [sriharsha1817](https://github.com/sriharsha1817)
 - **LinkedIn**: [harshabommineni](https://www.linkedin.com/in/harshabommineni/)
 - **LeetCode**: [harsha8171](https://leetcode.com/u/harsha8171/)
